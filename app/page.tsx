@@ -113,7 +113,7 @@ export default function Home() {
           </div>
           <div className="hero-socials">
             <a href="https://github.com/Coder-Manasa" target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a>
-            <a href="https://linkedin.com/in/manasa-km-3422b1329" target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn</a>
+            <a href="https://www.linkedin.com/in/manasa-km-3432b1329/" target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn</a>
             <a href="mailto:manasakm549@gmail.com"><Mail size={17} /> Email</a>
           </div>
         </motion.div>
@@ -204,7 +204,7 @@ export default function Home() {
           <a className="button button-primary" href="mailto:manasakm549@gmail.com">Get in touch <ArrowUpRight size={17} /></a>
           <div className="contact-links">
             <a href="mailto:manasakm549@gmail.com"><Mail size={16} /> manasakm549@gmail.com</a>
-            <a href="https://linkedin.com/in/manasa-km-3422b1329" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a>
+            <a href="https://www.linkedin.com/in/manasa-km-3432b1329/" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a>
             <a href="https://github.com/Coder-Manasa" target="_blank" rel="noreferrer"><Github size={16} /> GitHub</a>
           </div>
         </div>
