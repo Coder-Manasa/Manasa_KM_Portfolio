@@ -9,69 +9,21 @@ import {
 import { useState } from "react";
 
 const projects = [
-  {
-    number: "01",
-    name: "DocuMind AI",
-    type: "AI · RAG · Full Stack",
-    description: "A document intelligence application designed to let users upload files and ask questions grounded in their content.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Express", "PostgreSQL", "pgvector"],
-    link: "https://github.com/Coder-Manasa",
-    status: "Featured build",
-  },
-  {
-    number: "02",
-    name: "Canopy Studio",
-    type: "3D · Product Configurator",
-    description: "A product configurator with interactive 3D previews, configurable panels, a Fabric.js artwork editor, and PDF export.",
-    stack: ["React", "TypeScript", "Three.js", "Fabric.js", "Vite"],
-    link: "https://github.com/Coder-Manasa/canopy-studio",
-    status: "Featured build",
-  },
-  {
-    number: "03",
-    name: "AutoCompanion",
-    type: "AI · Mobile · Maps",
-    description: "An AI-powered trip planning and smart vehicle-document platform combining travel assistance, maps, document storage, and reminders.",
-    stack: ["Flutter", "Firebase", "Supabase", "Python", "Google Maps"],
-    link: "https://github.com/Coder-Manasa/AUTOCOMPANION-AI-powered-trip-planning-and-smart-document-storage",
-    status: "Flagship project",
-  },
-  {
-    number: "04",
-    name: "MediTrack",
-    type: "Full Stack · Healthcare",
-    description: "A healthcare management application with a React frontend and FastAPI backend, built around practical patient and admin workflows.",
-    stack: ["React", "Vite", "FastAPI", "Python", "SQLite"],
-    link: "https://github.com/Coder-Manasa/MediTrack",
-    status: "Deployed project",
-  },
-  {
-    number: "05",
-    name: "VibeCheck",
-    type: "NLP · Sentiment Analysis",
-    description: "A Reddit sentiment analysis application that helps explore community mood and discussion sentiment.",
-    stack: ["React", "Node.js", "Express", "NLP", "RSS"],
-    link: "https://github.com/Coder-Manasa/VibeCheck",
-    status: "Deployed project",
-  },
-  {
-    number: "06",
-    name: "Traffic Rule Violation Detection",
-    type: "Computer Vision · AI",
-    description: "A computer-vision project focused on identifying traffic-rule violations from visual input.",
-    stack: ["Python", "OpenCV", "Computer Vision"],
-    link: "https://github.com/Coder-Manasa",
-    status: "Academic project",
-  },
+  { number: "01", name: "RAG Audit Lab", type: "Research · LLM Evaluation · RAG", description: "An evaluation workbench for studying how domain-specific RAG systems respond to noisy, contradictory, stale, and misleading context. Research experiments are being prepared; results are not yet complete.", stack: ["Python", "LLMs", "RAG", "Evaluation", "Reproducibility"], repo: "https://github.com/Coder-Manasa/rag-noise-audit-lab", status: "Ongoing research" },
+  { number: "02", name: "DocuMind AI", type: "AI · RAG · Full Stack", description: "A document intelligence application that lets users ask questions about uploaded documents and receive context-grounded answers with citations.", stack: ["Next.js", "TypeScript", "Express", "PostgreSQL", "pgvector"], repo: "https://github.com/Coder-Manasa/DocuMind_AI", demo: "https://docu-mind-ai-five-sage.vercel.app/", status: "Live demo" },
+  { number: "03", name: "AutoCompanion AI", type: "AI · Mobile · Travel", description: "An AI-powered trip planner and smart vehicle assistant with travel support and vehicle-document management.", stack: ["Flutter", "Firebase", "Supabase", "Python", "Google Maps"], repo: "https://github.com/Coder-Manasa/Autocompanion-AI-based-Trip-planner-and-Smart-vehicle-assistant_", demo: "https://autocompanion-29d60.web.app/", status: "Live demo" },
+  { number: "04", name: "RoadGuard AI", type: "Computer Vision · Traffic Safety", description: "A traffic violation detection and enforcement console with media scanning, verification workflows, violation rules, and analytics.", stack: ["React", "TypeScript", "Vite", "Express", "Computer Vision"], repo: "https://github.com/Coder-Manasa/RoadGaurd-AI", demo: "https://traffic-violations-detection.vercel.app/", status: "Live demo" },
+  { number: "05", name: "EventFlow – Microservices", type: "Backend · Event-Driven Systems", description: "An event-driven microservices application built around service communication, persistent data, and asynchronous event handling.", stack: ["TypeScript", "Node.js", "NATS", "PostgreSQL", "Prisma"], repo: "https://github.com/Coder-Manasa/microservices-assignment", demo: "https://microservices-assignment.vercel.app/", status: "Live demo" },
+  { number: "06", name: "Canopy Studio", type: "Frontend · 2D/3D Product Configurator", description: "An interactive product configurator combining a 2D artwork editor, 3D preview, configurable panels, and PDF export.", stack: ["React", "TypeScript", "Fabric.js", "Three.js", "Vite"], repo: "https://github.com/Coder-Manasa/canopy-studio", demo: "https://canopy-studio-rj6u.vercel.app/", status: "Live demo" },
 ];
 
 const skillGroups = [
-  { icon: Code2, title: "Programming", items: ["Python", "Java", "JavaScript", "TypeScript", "SQL"] },
-  { icon: BrainCircuit, title: "AI & Computer Vision", items: ["NLP fundamentals", "Sentiment Analysis", "OpenCV", "TensorFlow", "SSD"] },
-  { icon: Globe2, title: "Frontend", items: ["React", "Next.js", "HTML5", "CSS3", "Tailwind CSS", "Vite"] },
-  { icon: Terminal, title: "Backend", items: ["Node.js", "Express", "FastAPI", "REST APIs", "API Integration"] },
-  { icon: Database, title: "Data & Cloud", items: ["PostgreSQL", "Firebase", "Supabase", "SQLite"] },
-  { icon: Smartphone, title: "Tools & Mobile", items: ["Flutter", "Dart", "Git", "GitHub", "Docker"] },
+  { icon: Code2, title: "Programming Languages", items: ["Python", "SQL"] },
+  { icon: Globe2, title: "Frameworks", items: ["React", "Node.js", "Express.js", "FastAPI", "Flutter"] },
+  { icon: Database, title: "Databases & Storage", items: ["PostgreSQL", "SQLite", "Supabase", "Firebase"] },
+  { icon: BrainCircuit, title: "AI & Machine Learning", items: ["LLMs", "RAG", "Gemini API", "OpenCV"] },
+  { icon: Layers3, title: "Core Concepts", items: ["Object-Oriented Programming", "REST APIs", "Database Management"] },
+  { icon: Terminal, title: "Development Tools", items: ["Git", "GitHub", "VS Code", "Postman"] },
 ];
 
 const nav = [
@@ -155,7 +107,7 @@ export default function Home() {
 
       <section id="skills" className="section-wrap section-block">
         <div className="section-label">02 / TOOLKIT</div>
-        <div className="section-heading"><h2>Skills &amp; technologies</h2><p>Tools I use to bring ideas to life.</p></div>
+        <div className="section-heading"><h2>Skills &amp; technologies</h2><p>Technologies I use across my software and AI projects.</p></div>
         <div className="skills-grid">
           {skillGroups.map((group, i) => {
             const Icon = group.icon;
@@ -170,7 +122,7 @@ export default function Home() {
 
       <section id="projects" className="section-wrap section-block">
         <div className="section-label">03 / SELECTED WORK</div>
-        <div className="section-heading projects-heading"><div><h2>Projects with purpose.</h2><p>A selection of things I&apos;ve designed, developed, and learned from.</p></div><a href="https://github.com/Coder-Manasa" target="_blank" rel="noreferrer" className="text-link">View GitHub <ArrowUpRight size={16} /></a></div>
+        <div className="section-heading projects-heading"><div><h2>Projects with purpose.</h2><p>Selected projects with live demos and source code.</p></div><a href="https://github.com/Coder-Manasa" target="_blank" rel="noreferrer" className="text-link">View GitHub <ArrowUpRight size={16} /></a></div>
         <div className="projects-grid">
           {projects.map((project, i) => <motion.article className="project-card" key={project.number} initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: (i % 3) * .08 }}>
             <div className="project-top"><span>{project.number} / 06</span><span className="project-status">{project.status}</span></div>
@@ -179,7 +131,10 @@ export default function Home() {
             <h3>{project.name}</h3>
             <p className="project-description">{project.description}</p>
             <div className="tag-list">{project.stack.map(item => <span key={item}>{item}</span>)}</div>
-            <a className="project-link" href={project.link} target="_blank" rel="noreferrer">Explore project <ExternalLink size={15} /></a>
+            <div className="project-actions">
+              <a className="project-link" href={project.repo} target="_blank" rel="noreferrer"><Github size={15} /> Source code <ExternalLink size={14} /></a>
+              {project.demo && <a className="project-demo" href={project.demo} target="_blank" rel="noreferrer">Live demo <ArrowUpRight size={15} /></a>}
+            </div>
           </motion.article>)}
         </div>
       </section>
